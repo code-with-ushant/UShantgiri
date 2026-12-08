@@ -232,7 +232,7 @@
     kolve: {
       title: 'KOLVE — Digital Solutions & Web Platform',
       badge: 'Co-Founder (Team of 4) • Next.js 16',
-      img: 'assets/image/kolve_studio.svg',
+      img: 'assets/image/kolve_logo.png',
       link: 'https://github.com/KOLV3/KOLV3',
       desc: 'Full-stack web application and digital solutions studio platform for KOLVE, based in Sunsari, Nepal.\n\nKey Engineering Architecture:\n• Co-founded by Ushant Giri alongside 3 partners (Sandesh Sunar, Bhishan Katwal, Jeshis Jamarkatel)\n• Next.js 16 server-rendered platform with TypeScript and Tailwind CSS v4\n• Automated 37-point CI design system and integration route audit suite\n• High-performance serverless endpoints with defensive security policies\n• Production deployment on Vercel with zero performance bottlenecks'
     },

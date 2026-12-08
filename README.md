@@ -78,7 +78,7 @@ UShantgiri/
 │   │   └── rep.js              # State router, Spotlight palette, Terminal CLI, WA Bot & form engine
 │   └── image/
 │       ├── mypp.png            # Optimized profile portrait
-│       ├── kolve_studio.svg    # KOLVE Studio vector illustration
+│       ├── kolve_logo.png      # KOLVE Studio official brand logo
 │       ├── lordshome_platform.svg # Lord's Home platform vector illustration
 │       ├── wireless_webcam.svg # Wireless Webcam architecture vector illustration
 │       ├── library_system.svg  # C Library Bookkeeping system vector illustration
