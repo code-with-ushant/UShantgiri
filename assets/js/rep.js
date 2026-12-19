@@ -230,18 +230,20 @@
 
   const projectCatalog = {
     kolve: {
-      title: 'KOLVE — Digital Solutions & Web Platform',
-      badge: 'Co-Founder (Team of 4) • Next.js 16',
-      img: 'assets/image/kolve_logo.png',
-      link: 'https://github.com/KOLV3/KOLV3',
-      desc: 'Full-stack web application and digital solutions studio platform for KOLVE, based in Sunsari, Nepal.\n\nKey Engineering Architecture:\n• Co-founded by Ushant Giri alongside 3 partners (Sandesh Sunar, Bhishan Katwal, Jeshis Jamarkatel)\n• Next.js 16 server-rendered platform with TypeScript and Tailwind CSS v4\n• Automated 37-point CI design system and integration route audit suite\n• High-performance serverless endpoints with defensive security policies\n• Production deployment on Vercel with zero performance bottlenecks'
+      title: 'KOLVE — Digital Service Provider',
+      badge: 'Team Project (4 Friends) • Next.js 16',
+      img: 'assets/image/kolve_logo.png?v=2',
+      link: 'https://kolv3.github.io/KOLV3/',
+      ctaLabel: 'Visit Website',
+      desc: 'Website and digital services project built by a 4-person student team in Sunsari, Nepal.\n\nHighlights:\n• Built with 3 friends (Sandesh Sunar, Bhishan Katwal, Jeshis Jamarkatel)\n• Next.js 16 web platform with TypeScript and Tailwind CSS v4\n• Automated CI checks for design consistency and route health\n• Deployed as a live public website at kolv3.github.io/KOLV3'
     },
     lords: {
-      title: "Lord's Home Nepal — Children Welfare Platform",
-      badge: 'Full-Stack & Privacy Safeguards • Node.js',
+      title: "Lord's Home Nepal — Children Welfare Website",
+      badge: 'Team Project • Node.js',
       img: 'assets/image/lordshome_platform.svg',
-      link: 'https://github.com/jeshisjamarkatel/lordshomenepal',
-      desc: "Official website and staff administration platform for Lord's Home Nepal children's welfare residence in Dharan-04, Sunsari.\n\nKey Engineering Architecture:\n• Native Node.js HTTP server built with zero runtime dependencies\n• Bidirectional English and Nepali bilingual translation and content infrastructure\n• Automated image mosaic face-blurring pipeline ensuring child privacy compliance\n• 16-point automated verification test suite verifying security headers and rate limits"
+      link: 'https://lords-home-nepal.vercel.app/',
+      ctaLabel: 'Visit Website',
+      desc: "Website and staff administration portal for Lord's Home Nepal children's welfare residence in Dharan-04, Sunsari.\n\nHighlights:\n• Native Node.js HTTP server with minimal runtime dependencies\n• English and Nepali bilingual content support\n• Face-blurring mosaic tool to help protect child privacy in photos\n• Live deployment hosted on Vercel at lords-home-nepal.vercel.app"
     },
     sys: {
       title: 'Wireless Webcam Pro (Sub-50ms 1080p 60FPS)',
@@ -274,8 +276,7 @@
     arch: {
       title: 'Portfolio Architecture & Apple Design System',
       badge: 'Web Architecture',
-      img: 'assets/image/project web.png',
-      link: 'https://github.com/code-with-ushant/UShantgiri',
+      img: 'assets/image/portfolio_preview.jpg',
       desc: 'Personal engineering showcase built strictly adhering to Apple WWDC fluid interface design principles.\n\nKey Engineering Architecture:\n• Zero bloated runtime frameworks (Vanilla ES6+)\n• Web Audio API synthesized micro-haptic clicks\n• macOS Spotlight fuzzy search command palette (⌘K)\n• Fully responsive fluid layout with critically damped spring transitions'
     }
   };
@@ -287,7 +288,17 @@
     if (sheetTitle) sheetTitle.textContent = data.title;
     if (sheetBadge) sheetBadge.textContent = data.badge;
     if (sheetDesc) sheetDesc.textContent = data.desc;
-    if (sheetLink) sheetLink.href = data.link;
+    if (sheetLink) {
+      if (data.link) {
+        sheetLink.href = data.link;
+        sheetLink.style.display = '';
+        const labelSpan = sheetLink.querySelector('span');
+        if (labelSpan) labelSpan.textContent = data.ctaLabel || 'Open on GitHub';
+      } else {
+        sheetLink.removeAttribute('href');
+        sheetLink.style.display = 'none';
+      }
+    }
 
     sheetBackdrop.classList.add('active');
     sheetBackdrop.setAttribute('aria-hidden', 'false');
@@ -330,10 +341,10 @@
     { label: 'Overview & About', category: 'Navigation', action: () => switchTab('about') },
     { label: 'Resume & Academic Degree', category: 'Navigation', action: () => switchTab('resume') },
     { label: 'Engineering Projects', category: 'Navigation', action: () => switchTab('portfolio') },
-    { label: 'Key Milestones & Ventures', category: 'Navigation', action: () => switchTab('milestones') },
+    { label: 'Milestones & Projects', category: 'Navigation', action: () => switchTab('milestones') },
     { label: 'Contact & Collaboration', category: 'Navigation', action: () => switchTab('contact') },
     { label: 'Developer Terminal (Interactive CLI)', category: 'Tools', action: () => openTerminalModal() },
-    { label: 'KOLVE Studio (Co-Founder & Web Platform)', category: 'Venture', action: () => openSheet('kolve') },
+    { label: 'KOLVE (Team Project & Website)', category: 'Website', action: () => openSheet('kolve') },
     { label: "Lord's Home Nepal (Welfare Platform & Privacy)", category: 'Project', action: () => openSheet('lords') },
     { label: 'Wireless Webcam Pro (Sub-50ms 1080p)', category: 'Project', action: () => openSheet('sys') },
     { label: 'CCT Campus Bus Tracker (Live GPS)', category: 'Project', action: () => openSheet('web') },
@@ -343,7 +354,7 @@
     { label: 'Supabase (PostgreSQL & Realtime Cloud Backend)', category: 'Skill', action: () => switchTab('about') },
     { label: 'Firebase (Cloud Firestore & Auth Infrastructure)', category: 'Skill', action: () => switchTab('about') },
     { label: 'Chat on WhatsApp (+977 9805315275)', category: 'Action', action: () => {
-      window.open('https://wa.me/9779805315275', '_blank');
+      window.open('https://wa.me/9779805315275', '_blank', 'noopener,noreferrer');
     }},
     { label: 'Open Offline Concierge Bot', category: 'Action', action: () => {
       if (window.toggleWaModal) window.toggleWaModal(true);
@@ -518,7 +529,7 @@
     help: () => [
       'Available studio commands:',
       '  <span class="terminal-accent-val">skills</span>      — Render tech stack tree',
-      '  <span class="terminal-accent-val">kolve</span>       — Inspect KOLVE studio venture specs',
+      '  <span class="terminal-accent-val">kolve</span>       — Inspect KOLVE team project info',
       '  <span class="terminal-accent-val">lordshome</span>   — Inspect Lord\'s Home Nepal platform',
       '  <span class="terminal-accent-val">student_db</span>  — Simulate C-based student record database',
       '  <span class="terminal-accent-val">library_db</span>  — Simulate C library inventory & author search',
@@ -528,20 +539,18 @@
       '  <span class="terminal-accent-val">clear</span>       — Clear terminal history'
     ],
     kolve: () => [
-      '[KOLVE - Digital Solutions & Systems Studio]:',
-      '  Role: Co-Founder & Lead Systems / Backend Engineer',
-      '  Partners: Ushant Giri + 3 Co-Founders (Sandesh, Bhishan, Jeshis)',
-      '  Stack: Next.js 16, TypeScript, Tailwind CSS v4, Automated CI Quality Audit',
-      '  Mission: Real problems. Practical solutions. Built with technology.',
-      '  Repo: https://github.com/KOLV3/KOLV3'
+      '[KOLVE - Digital Service Provider]:',
+      '  Role: Team Member & Developer',
+      '  Team: Ushant Giri + 3 Friends (Sandesh, Bhishan, Jeshis)',
+      '  Stack: Next.js 16, TypeScript, Tailwind CSS v4',
+      '  Website: https://kolv3.github.io/KOLV3/'
     ],
     lordshome: () => [
-      "[Lord's Home Nepal - Welfare & Staff Administration]:",
-      '  Role: Lead Full-Stack Developer & Privacy Systems',
-      '  Architecture: Zero-dependency native Node.js HTTP server',
-      '  Safeguards: Automated face-blur mosaic tool for child privacy',
-      '  Language: Bidirectional English and Nepali bilingual engine',
-      '  Repo: https://github.com/jeshisjamarkatel/lordshomenepal'
+      "[Lord's Home Nepal - Welfare Website & Portal]:",
+      '  Role: Developer & Contributor',
+      '  Stack: Native Node.js HTTP server, English/Nepali bilingual support',
+      '  Privacy: Face-blur mosaic tool for child photos',
+      '  Website: https://lords-home-nepal.vercel.app/'
     ],
     skills: () => [
       '├── Backend & Cloud',
@@ -554,7 +563,7 @@
       '│   ├── C / C++ (Data Structures, Pointers, Binary File I/O)',
       '│   └── JavaScript (ES6+, Modern Semantic Architecture)',
       '└── Academic Degree',
-      '    └── BIT — Central Campus of Technology (CCT), Dharan'
+      '    └── BIT (3rd Semester • Ongoing) — Central Campus of Technology (CCT), Dharan'
     ],
     student_db: () => [
       '[C Memory DB]: Initializing struct records buffer (sizeof=128B)...',
@@ -827,6 +836,7 @@
           formFeedback.style.border = '1px solid rgba(255, 59, 48, 0.3)';
           formFeedback.innerHTML = 'Transmission failed. You can connect directly on <a href="https://wa.me/9779805315275" target="_blank" rel="noopener noreferrer" style="color: inherit; text-decoration: underline; font-weight: 600;">WhatsApp (+977 9805315275)</a> or via email ushantgiri3@gmail.com.';
         }
+        formBtn.disabled = false;
         playHapticClick(400, 0.02);
       } finally {
         formBtn.innerHTML = originalBtnHtml;
@@ -894,17 +904,17 @@
   // Pre-scripted responses for offline assistant
   const scriptedBotReplies = {
     project: {
-      text: "Ushant specializes in end-to-end full-stack software: high-throughput web apps (Next.js 16, TypeScript), backend APIs (FastAPI, Node.js), cloud databases (Supabase, Firebase), and streaming systems. Ready to review project scopes, timelines, or technical specs directly on WhatsApp.",
+      text: "Ushant is a 3rd-semester BIT student building web apps (Next.js, TypeScript, HTML/CSS/JS), backend APIs (FastAPI, Node.js), database projects (Supabase, Firebase), and C programming coursework. Feel free to reach out about internships or projects on WhatsApp.",
       ctaText: "Chat on WhatsApp about a Project",
-      prefill: "Hi Ushant, I would like to discuss a software project with you."
+      prefill: "Hi Ushant, I would like to discuss a project or collaboration with you."
     },
     kolve: {
-      text: "Ushant is Co-Founder & Lead Systems Engineer at KOLVE alongside 3 partners (Sandesh, Bhishan, Jeshis). KOLVE is an independent digital services and solutions studio in Sunsari, Nepal delivering modern Next.js platforms and practical technology.",
-      ctaText: "Inquire about KOLVE Services",
-      prefill: "Hi Ushant, I'm interested in KOLVE services and collaboration."
+      text: "KOLVE is a digital services website built by Ushant and 3 friends (Sandesh, Bhishan, Jeshis) in Sunsari, Nepal. You can check it out at https://kolv3.github.io/KOLV3/.",
+      ctaText: "Ask about KOLVE on WhatsApp",
+      prefill: "Hi Ushant, I saw KOLVE on your portfolio and wanted to ask about it."
     },
     stack: {
-      text: "Core engineering competencies include FastAPI, Supabase, Firebase, Node.js, and WebSockets on the backend; Python, C, and C++ for algorithms and data structures; and Next.js, TypeScript, and modern CSS on the frontend.",
+      text: "Currently working with FastAPI, Supabase, Firebase, Node.js, and WebSockets on the backend; Python, C, and C++ for coursework and algorithms; and Next.js, TypeScript, and modern CSS on the frontend.",
       ctaText: "Discuss Tech Specs on WhatsApp",
       prefill: "Hi Ushant, reaching out regarding your technical stack and capabilities."
     },
@@ -931,7 +941,7 @@
     if (!waBody) return;
     const bubble = document.createElement('div');
     bubble.className = 'wa-msg-bubble outgoing';
-    const escaped = text.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
+    const escaped = escapeHtml(text);
     bubble.innerHTML = `
       <p class="wa-msg-text">${escaped}</p>
       <span class="wa-msg-meta">You • Just now</span>

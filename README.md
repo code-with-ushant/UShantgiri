@@ -1,4 +1,4 @@
-# Ushant Giri — Systems Developer, Founder & Engineering Portfolio
+# Ushant Giri — BIT Student & Developer Portfolio
 
 [![Vanilla JS](https://img.shields.io/badge/Architecture-Vanilla%20ES6+-F7DF1E?logo=javascript&logoColor=black)](assets/js/rep.js)
 [![CSS3 Design](https://img.shields.io/badge/Design_System-Apple_WWDC_Glass-0071e3)](assets/css/sty.css)
@@ -7,9 +7,9 @@
 [![SEO Optimized](https://img.shields.io/badge/SEO-Ranked_for_Itahari_Nepal-blue)]()
 [![License: MIT](https://img.shields.io/badge/License-MIT-brightgreen.svg)](LICENSE)
 
-An Apple-inspired personal engineering portfolio and systems sandbox designed by **Ushant Giri**, a software developer, programmer, and founder based in **Itahari, Sunsari District, Koshi Province, Nepal**.
+A personal portfolio website built by **Ushant Giri**, a 3rd-semester BIT undergraduate and developer based in **Itahari, Sunsari District, Koshi Province, Nepal**.
 
-The platform showcases production systems, startup ventures, live transit telemetry, low-level computational foundations in C/C++, and full-stack cloud architecture (FastAPI, Supabase, Firebase, Node.js).
+The site shares student and team web projects, a campus bus tracking app, a Wi-Fi webcam experiment, C programming coursework, and backend learning projects (FastAPI, Supabase, Firebase, Node.js).
 
 ---
 
@@ -40,16 +40,16 @@ The platform showcases production systems, startup ventures, live transit teleme
 
 ---
 
-## 🚀 Ventures & Featured Projects
+## Featured Projects
 
-| Project / Venture | Role | Core Technologies | Live Scope |
+| Project | Role | Core Technologies | Live Scope |
 | :--- | :--- | :--- | :--- |
-| **[KOLVE Studio](https://github.com/code-with-ushant)** | Co-Founder & Systems Lead | Next.js 16, TypeScript, Tailwind CSS v4, CI Audits | Independent digital solutions & systems studio co-founded with 3 partners. |
-| **[CCT Real-Time Bus Tracker](https://github.com/code-with-ushant/Bus-Tracker)** | Project Lead & Full-Stack Eng | Node.js, WebSockets, Leaflet.js, Android GPS | Live campus transit tracking solving commute uncertainty across Dharan/Sunsari. |
-| **[Lord's Home Nepal Platform](https://github.com/jeshisjamarkatel/lordshomenepal)** | Backend & Core Infrastructure | Node.js Core, HTTP Server, Bilingual Engine, Face-Blur | Public welfare residence platform with automated image privacy safeguards for children. |
-| **[Wireless Webcam Pro](https://github.com/code-with-ushant/wirelesswebcam)** | Systems Video Engineer | Python, Android MediaCodec H.264, PyAV, Sockets | Ultra-low latency (<50ms) 1080p 60FPS video pipeline for OBS & streaming. |
-| **[C Student Database](https://github.com/code-with-ushant/learning-c/blob/main/project.c)** | Systems Programmer | C, Struct Packing, Binary File I/O, Heap Memory | High-performance student registry with binary file persistence and record indexing. |
-| **[C Library Bookkeeping System](https://github.com/code-with-ushant/learning-c/blob/main/otherproject/library_bookkeeping.c)** | Systems Programmer | C, Dynamic Allocation, File Streams, Linear Search | Low-overhead book tracking, stock issuance, and catalogue maintenance system. |
+| **[KOLVE \| Digital Service Provider](https://kolv3.github.io/KOLV3/)** | Team Member & Developer | Next.js 16, TypeScript, Tailwind CSS v4 | Digital services website built with 3 friends (Sandesh, Bhishan, Jeshis). |
+| **CCT Real-Time Bus Tracker** | Student Project | Node.js, WebSockets, Leaflet.js, Android GPS | Campus bus tracking app built for CCT, Dharan. |
+| **[Lord's Home Nepal](https://lords-home-nepal.vercel.app/)** | Developer & Contributor | Node.js Core, HTTP Server, Bilingual Engine, Face-Blur | Website and staff portal for a children's welfare residence in Dharan. |
+| **[Wireless Webcam Pro](https://github.com/code-with-ushant/Wireless-Webcam-Pro)** | Personal Project | Python, Android MediaCodec H.264, PyAV, Sockets | Wi-Fi Android-to-PC webcam streaming tool for OBS & Zoom. |
+| **[C Student Database](https://github.com/code-with-ushant/learning-c/blob/main/otherproject/student_database.c)** | Coursework / C Project | C, Structs, Binary File I/O | Console-based student record manager with binary file storage. |
+| **[C Library Bookkeeping System](https://github.com/code-with-ushant/learning-c/blob/main/otherproject/library_bookkeeping.c)** | Coursework / C Project | C, Dynamic Allocation, File Streams | Console library catalog and author search utility. |
 
 ---
 
@@ -84,7 +84,7 @@ UShantgiri/
 │       ├── library_system.svg  # C Library Bookkeeping system vector illustration
 │       ├── bustracker.png      # CCT Bus Tracker UI preview
 │       ├── Screenshot...png    # C Student Database terminal preview
-│       ├── project web.png     # Portfolio design preview
+│       ├── portfolio_preview.jpg # Portfolio design preview
 │       └── webpage.png         # Full-page documentation preview
 ├── LICENSE                     # MIT License
 └── README.md                   # Repository documentation
@@ -131,7 +131,7 @@ This repository is optimized for deployment via **GitHub Pages**:
 
 ## 📬 Contact & Inquiries
 
-- **Lead Engineer & Co-Founder**: Ushant Giri
+- **Name**: Ushant Giri (BIT 3rd Semester, CCT Dharan)
 - **WhatsApp**: [+977 9805315275](https://wa.me/9779805315275)
 - **Email**: [ushantgiri3@gmail.com](mailto:ushantgiri3@gmail.com)
 - **GitHub**: [@code-with-ushant](https://github.com/code-with-ushant)
